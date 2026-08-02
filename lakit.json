@@ -1,7 +1,7 @@
 {
 	"copu": {
 		"ru": "Копировать",  
-		"en": "Copu",
+		"en": "Copy",
 		"ja": "コピー"
 	},
 	"past": {
@@ -26,7 +26,7 @@
 	},
 	"save_file": {
 		"ru": "Файл сохранен", 
-		"en": "File save",
+		"en": "File saved",
 		"ja": "ファイルに保存されました"
 	},
 	"open_file": {
@@ -36,7 +36,7 @@
 	},	
 	"error_scan": {
 		"ru": "Неудалось распознать", 
-		"en": "Scan false",
+		"en": "Scan failed",
 		"ja": "スキャン失敗"
 	}
 }

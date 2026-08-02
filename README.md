@@ -3,11 +3,14 @@
 A lightweight and responsive **Text-to-QR Code Web App** built with **HTML, CSS, and JavaScript**.
 This tool allows users to **convert any text into a QR code**, preview it instantly, and **save the generated QR code as a PNG file**.
 
+---
 
 ## 🧩 Project Overview
 
 The **Text-to-QR Code Generator** is designed to make text encryption into QR codes simple and intuitive.
 You can generate QR codes for any type of content — **URLs, phone numbers, email addresses, plain text, or contact info** — and download or scan them directly from the interface.
+
+---
 
 ## ✨ Key Features
 
@@ -18,10 +21,13 @@ You can generate QR codes for any type of content — **URLs, phone numbers, ema
 ✅ **Scan Support** – QR code can be scanned by any camera or QR scanning app.
 ✅ **Offline Friendly** – Works even without an internet connection.
 
+---
 
 ## 🖼️ Screenshot
 
 ![App Screenshot](screens.png)
+
+---
 
 ## 🛠️ Tech Stack
 
@@ -32,6 +38,7 @@ You can generate QR codes for any type of content — **URLs, phone numbers, ema
 | **Output**        | PNG image download                              |
 | **Compatibility** | Works on all modern browsers and mobile devices |
 
+---
 
 ## 📂 Folder Structure
 
@@ -48,6 +55,8 @@ Text-to-QR_Code/
 └── README.md         # Project documentation
 ```
 
+---
+
 ## ⚙️ How to Use
 
 1. Open the web app in your browser (`index.html`).
@@ -55,6 +64,8 @@ Text-to-QR_Code/
 3. Click **Generate QR Code**.
 4. Preview the QR code instantly on the screen.
 5. Click **Save / Download** to export the QR code in `.png` format.
+
+---
 
 ## 💡 Use Cases
 
@@ -64,17 +75,24 @@ Text-to-QR_Code/
 * 🗒️ Save notes, IDs, or short messages as QR
 * 🎓 Educational or portfolio QR links
 
+---
+
 ## 🧠 Project Highlights
 
 * Built as a **mini utility project** to demonstrate web-based text encryption and visualization.
 * Fully **client-side**, no database or backend required.
 * Can be integrated into larger projects (like your **Shoutout Form**) to generate QR-based access or tracking links.
 
+---
+
 ## 📜 License
 
 This project is licensed under the **MIT License**.
 
+---
+
 **Developed with ❤️ by [Vignesh G](https://github.com/Vigneshgbe)**
 
+---
 
 
